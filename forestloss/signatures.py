@@ -41,7 +41,7 @@ def fill_clouds(curves, sigma=config.GAUSSIAN_SIGMA):
     empty = np.isnan(curves).all(axis=1)
     filled = (pd.DataFrame(curves.T)
               .interpolate(method="linear", axis=0, limit_direction="both")
-              .to_numpy(dtype=np.float32).T)
+              .to_numpy(dtype=np.float32, copy=True).T)
     if sigma and sigma > 0:
         filled = gaussian_filter1d(np.nan_to_num(filled), sigma=sigma, axis=1, mode="nearest")
     filled[empty] = np.nan
