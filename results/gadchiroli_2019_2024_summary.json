@@ -1,0 +1,43 @@
+{
+  "aoi": "aois/gadchiroli.geojson",
+  "year_before": 2019,
+  "year_after": 2024,
+  "tree_cover_source": "Dynamic World tree probability",
+  "signature_source": "self-derived from Dynamic World labels",
+  "aoi_area_ha": 11592.7,
+  "tree_area_before_ha": 5933.7,
+  "tree_area_after_ha": 5091.0,
+  "loss_raw_ha": 31.0,
+  "loss_final_ha": 27.6,
+  "loss_attributed_ha": 27.6,
+  "mean_signature_distance": 2.405,
+  "areas": [
+    {
+      "class_code": 1,
+      "driver": "Agriculture",
+      "pixels": 281,
+      "area_ha": 2.81,
+      "share_of_loss_pct": 10.2
+    },
+    {
+      "class_code": 2,
+      "driver": "Barren & others",
+      "pixels": 759,
+      "area_ha": 7.59,
+      "share_of_loss_pct": 27.5
+    },
+    {
+      "class_code": 3,
+      "driver": "Seasonal herbs",
+      "pixels": 1717,
+      "area_ha": 17.17,
+      "share_of_loss_pct": 62.3
+    }
+  ],
+  "agreement_with_dw_label_pct": 60.3,
+  "hansen_check": {
+    "our_loss_confirmed_by_hansen_pct": 14.1,
+    "hansen_loss_detected_by_us_pct": 41.6,
+    "hansen_loss_ha": 9.4
+  }
+}

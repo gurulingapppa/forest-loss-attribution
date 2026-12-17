@@ -1,0 +1,40 @@
+{
+ "type": "FeatureCollection",
+ "name": "gadchiroli",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "gadchiroli",
+    "description": "Gadchiroli, Maharashtra: dry-deciduous forest"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       80.05,
+       19.75
+      ],
+      [
+       80.14999999999999,
+       19.75
+      ],
+      [
+       80.14999999999999,
+       19.85
+      ],
+      [
+       80.05,
+       19.85
+      ],
+      [
+       80.05,
+       19.75
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

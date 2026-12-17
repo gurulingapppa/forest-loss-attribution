@@ -1,0 +1,43 @@
+{
+  "aoi": "aois/khammam_east.geojson",
+  "year_before": 2019,
+  "year_after": 2024,
+  "tree_cover_source": "Dynamic World tree probability",
+  "signature_source": "self-derived from Dynamic World labels",
+  "aoi_area_ha": 11753.1,
+  "tree_area_before_ha": 4849.5,
+  "tree_area_after_ha": 4156.2,
+  "loss_raw_ha": 542.0,
+  "loss_final_ha": 498.7,
+  "loss_attributed_ha": 498.7,
+  "mean_signature_distance": 2.982,
+  "areas": [
+    {
+      "class_code": 1,
+      "driver": "Agriculture",
+      "pixels": 8696,
+      "area_ha": 86.96,
+      "share_of_loss_pct": 17.4
+    },
+    {
+      "class_code": 2,
+      "driver": "Barren & others",
+      "pixels": 12440,
+      "area_ha": 124.4,
+      "share_of_loss_pct": 24.9
+    },
+    {
+      "class_code": 3,
+      "driver": "Seasonal herbs",
+      "pixels": 28731,
+      "area_ha": 287.31,
+      "share_of_loss_pct": 57.6
+    }
+  ],
+  "agreement_with_dw_label_pct": 65.4,
+  "hansen_check": {
+    "our_loss_confirmed_by_hansen_pct": 39.5,
+    "hansen_loss_detected_by_us_pct": 19.7,
+    "hansen_loss_ha": 1002.8
+  }
+}

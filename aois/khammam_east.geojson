@@ -1,0 +1,40 @@
+{
+ "type": "FeatureCollection",
+ "name": "khammam_east",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "khammam_east",
+    "description": "Khammam, Telangana: forest and plantation mosaic"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       80.8,
+       17.3
+      ],
+      [
+       80.89999999999999,
+       17.3
+      ],
+      [
+       80.89999999999999,
+       17.400000000000002
+      ],
+      [
+       80.8,
+       17.400000000000002
+      ],
+      [
+       80.8,
+       17.3
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}
